@@ -1,0 +1,19 @@
+{
+  "name": "Expense Tracker Pro • Dunindu",
+  "short_name": "Expense Pro",
+  "description": "Personal Finance, Budget & Ledger Tracker App",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050811",
+  "theme_color": "#050811",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
